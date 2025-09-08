@@ -1,0 +1,8 @@
+rasterio
+numpy
+pandas
+Pillow
+scikit-learn
+matplotlib
+seaborn
+tensorflow
